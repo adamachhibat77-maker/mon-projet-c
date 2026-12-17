@@ -5,7 +5,7 @@
 int main() {
     int x = 10, y = 5;
 
-    printf("=== Calculatrice A ===\n\n");
+    printf("=== Calculatrice finale ===\n\n");
     printf("Valeurs initiales : x = %d, y = %d\n\n", x, y);
 
     printf("Addition : %d + %d = %d\n", x, y, addition(x, y));
